@@ -1,5 +1,8 @@
 # CPC & Civil Procedure Updates
 
+### [Government Ban On TikTok App Does Not Make Mark Available To Others: Delhi High Court](https://www.verdictum.in/delhi-high-court/tiktok-ltd-v-sandeep-singh-govt-ban-on-tiktok-app-sewing-machine-maker-1626698)
+- Sun, 29 Nov 2026 11:30:50 GMT
+
 ### [MCD Receipts, Municipal Correspondence & Electricity Bills Don’t Establish Property Ownership: Delhi High Court](https://www.verdictum.in/delhi-high-court/neera-suri-v-jagjit-singh-sawhney-since-deceased-thr-lrs-2026dhc10404-mcd-receipts-ownership-1626541)
 - Fri, 27 Nov 2026 04:30:03 GMT
 
