@@ -1,5 +1,11 @@
 # CPC & Civil Procedure Updates
 
+### [Categorical Admission In Written Statement Cannot Be Withdrawn By Amendment So As To Introduce A Totally Different Case: Supreme Court](https://www.verdictum.in/supreme-court/shrimant-vikramsinghlakshmansingh-raje-jadhav-rao-v-gulab-didalisha-fakir-written-statement-amendment-1626845)
+- Tue, 01 Dec 2026 12:10:11 GMT
+
+### [Failure To Object In Written Statement Not Waiver Of Statutory Notice U/S 80 CPC: Bombay High Court](https://www.livelaw.in/high-court/bombay-high-court/failure-to-object-in-written-statement-no-waiver-of-statutory-notice-560811)
+- Tue, 01 Dec 2026 13:40:29 GMT
+
 ### [Government Ban On TikTok App Does Not Make Mark Available To Others: Delhi High Court](https://www.verdictum.in/delhi-high-court/tiktok-ltd-v-sandeep-singh-govt-ban-on-tiktok-app-sewing-machine-maker-1626698)
 - Sun, 29 Nov 2026 11:30:50 GMT
 
