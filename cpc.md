@@ -1,5 +1,11 @@
 # CPC & Civil Procedure Updates
 
+### [GPF & Insurance Deductions Can't Be Excluded From Salary While Computing Motor Accident Compensation: Andhra Pradesh High Court](https://www.verdictum.in/andhra-pradesh-high-court/gpf-insurance-deductions-cant-excluded-salary-motor-accident-1626896)
+- Wed, 02 Dec 2026 06:50:00 GMT
+
+### [Waiver U/S 80 CPC Notice Must Be Express At Time Of Institution Of Suit, Silence In Written Statement Not Enough: Bombay High Court](https://www.verdictum.in/bombay-high-court/ms-harsh-advertising-a-proprietary-firm-through-vikram-fatehchandka-v-state-of-maharashtra-through-office-of-the-section-officer-section-80-cpc-1626920)
+- Wed, 02 Dec 2026 11:40:18 GMT
+
 ### [Categorical Admission In Written Statement Cannot Be Withdrawn By Amendment So As To Introduce A Totally Different Case: Supreme Court](https://www.verdictum.in/supreme-court/shrimant-vikramsinghlakshmansingh-raje-jadhav-rao-v-gulab-didalisha-fakir-written-statement-amendment-1626845)
 - Tue, 01 Dec 2026 12:10:11 GMT
 
