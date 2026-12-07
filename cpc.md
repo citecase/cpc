@@ -1,5 +1,8 @@
 # CPC & Civil Procedure Updates
 
+### [Decree Of Deputy Master Of English High Court Is Decree Of Notified “Superior Court” U/S 44A CPC: Bombay High Court](https://www.verdictum.in/bombay-high-court/the-movies-begin-limited-v-sheetal-vinod-talwar-high-court-in-england-us-44a-cpc-1627212)
+- Mon, 07 Dec 2026 05:20:38 GMT
+
 ### [GPF & Insurance Deductions Can't Be Excluded From Salary While Computing Motor Accident Compensation: Andhra Pradesh High Court](https://www.verdictum.in/andhra-pradesh-high-court/gpf-insurance-deductions-cant-excluded-salary-motor-accident-1626896)
 - Wed, 02 Dec 2026 06:50:00 GMT
 
