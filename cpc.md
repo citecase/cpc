@@ -1,5 +1,11 @@
 # CPC & Civil Procedure Updates
 
+### [Order 39 Rule 2A CPC | Is Detention/Property Attachment Mandatory For Injunction Violation? Supreme Court Refers To Larger Bench](https://www.livelaw.in/supreme-court/order-39-rule-2a-cpc-is-detentionproperty-attachment-mandatory-for-injunction-violation-supreme-court-refers-to-larger-bench-561484)
+- Mon, 07 Dec 2026 10:20:24 GMT
+
+### [Proceedings Under Section 12 Domestic Violence Act Governed By CrPC, Not CPC: Orissa High Court](https://www.livelaw.in/high-court/orissa-high-court/orissa-high-court-proceedings-domestic-violence-act-crpc-instead-cpc-561495)
+- Mon, 07 Dec 2026 11:31:18 GMT
+
 ### [Decree Of Deputy Master Of English High Court Is Decree Of Notified “Superior Court” U/S 44A CPC: Bombay High Court](https://www.verdictum.in/bombay-high-court/the-movies-begin-limited-v-sheetal-vinod-talwar-high-court-in-england-us-44a-cpc-1627212)
 - Mon, 07 Dec 2026 05:20:38 GMT
 
