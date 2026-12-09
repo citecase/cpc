@@ -1,5 +1,8 @@
 # CPC & Civil Procedure Updates
 
+### [Maintenance Order Already In Existence When Interim Order Was Passed Cannot By Itself Be Change In Circumstances U/S 25(2) DV Act: Orissa High Court](https://www.verdictum.in/orissa-high-court/b-v-s-domestic-violence-act-interim-order-crpc-cpc-1627346)
+- Wed, 09 Dec 2026 04:30:53 GMT
+
 ### [Order 39 Rule 2A CPC | Is Detention/Property Attachment Mandatory For Injunction Violation? Supreme Court Refers To Larger Bench](https://www.livelaw.in/supreme-court/order-39-rule-2a-cpc-is-detentionproperty-attachment-mandatory-for-injunction-violation-supreme-court-refers-to-larger-bench-561484)
 - Mon, 07 Dec 2026 10:20:24 GMT
 
