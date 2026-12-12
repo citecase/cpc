@@ -1,5 +1,8 @@
 # CPC & Civil Procedure Updates
 
+### [LiveLaw Academy Announces Judiciary Civil Law Mastery Programme on CPC, TPA, Registration Act and Specific Relief Act](https://www.livelaw.in/top-stories/livelaw-academy-announces-judiciary-civil-law-mastery-programme-on-cpc-tpa-registration-act-and-specific-relief-act-562328)
+- Sat, 12 Dec 2026 14:01:12 GMT
+
 ### [Delhi High Court proposes gender-neutral amendment to CPC rule on service of notices and summons](https://www.scconline.com/blog/post/2026/12/11/delhi-high-court-gender-neutral-cpc-amendment/)
 - Fri, 11 Dec 2026 05:30:36 +0000
 
