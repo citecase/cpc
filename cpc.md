@@ -1,5 +1,8 @@
 # CPC & Civil Procedure Updates
 
+### [Motor Accident Claims Tribunal Has No Power To Strike Off Insurer’s Defence: Allahabad High Court](https://www.verdictum.in/allahabad-high-court/icici-lombard-general-insurance-co-ltd-thru-power-of-attorney-holder-mr-sumit-kumar-v-uttam-kumar-and-4-others-2026ahc-lko86880-1627638)
+- Sun, 13 Dec 2026 10:30:22 GMT
+
 ### [LiveLaw Academy Announces Judiciary Civil Law Mastery Programme on CPC, TPA, Registration Act and Specific Relief Act](https://www.livelaw.in/top-stories/livelaw-academy-announces-judiciary-civil-law-mastery-programme-on-cpc-tpa-registration-act-and-specific-relief-act-562328)
 - Sat, 12 Dec 2026 14:01:12 GMT
 
