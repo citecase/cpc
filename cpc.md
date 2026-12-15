@@ -1,5 +1,11 @@
 # CPC & Civil Procedure Updates
 
+### [Unconditional Withdrawal and Interest on Awarded Amounts: A Critique of National Seeds Corporation Ltd. v. National Agro Seed Corporation](https://www.scconline.com/blog/post/2026/12/15/national-seeds-arbitral-award-interest-order-21-rule-1-cpc/)
+- Tue, 15 Dec 2026 03:30:34 +0000
+
+### [Order 23 Rule 3 CPC | Non-Party To Suit With Direct Interest Can Seek Recall Of Compromise Decree : Supreme Court](https://www.livelaw.in/supreme-court/order-23-rule-3-cpc-non-party-to-suit-with-direct-interest-can-seek-recall-of-compromise-decree-supreme-court-562569)
+- Tue, 15 Dec 2026 04:41:15 GMT
+
 ### [Motor Accident Claims Tribunal Has No Power To Strike Off Insurer’s Defence: Allahabad High Court](https://www.verdictum.in/allahabad-high-court/icici-lombard-general-insurance-co-ltd-thru-power-of-attorney-holder-mr-sumit-kumar-v-uttam-kumar-and-4-others-2026ahc-lko86880-1627638)
 - Sun, 13 Dec 2026 10:30:22 GMT
 
