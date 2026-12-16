@@ -1,5 +1,8 @@
 # CPC & Civil Procedure Updates
 
+### [Order Declining Ex-Parte Injunction & Issuing Notice To Opposite Party Neither Appealable Nor Revisable Under CPC: Allahabad High Court](https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-notice-issued-ex-parte-injunction-revision-against-order-notice-not-maintainable-562783)
+- Wed, 16 Dec 2026 07:00:30 GMT
+
 ### [Assistant Manager (Legal) Vacancy At Andhra Pradesh Capital Region Development Authority](https://www.verdictum.in/job-updates/andhra-pradesh-capital-region-development-authority-1627815)
 - Tue, 15 Dec 2026 16:00:58 GMT
 
