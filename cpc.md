@@ -1,5 +1,11 @@
 # CPC & Civil Procedure Updates
 
+### [Assistant Manager (Legal) Vacancy At Andhra Pradesh Capital Region Development Authority](https://www.verdictum.in/job-updates/andhra-pradesh-capital-region-development-authority-1627815)
+- Tue, 15 Dec 2026 16:00:58 GMT
+
+### [Order VII Rule 11 CPC | Plaint Can't Be Rejected Based On Subsequent Developments Not Pleaded In Suit : Supreme Court](https://www.livelaw.in/top-stories/order-vii-rule-11-cpc-plaint-cant-be-rejected-based-on-subsequent-developments-not-pleaded-in-suit-supreme-court-562718)
+- Tue, 15 Dec 2026 14:05:52 GMT
+
 ### [Unconditional Withdrawal and Interest on Awarded Amounts: A Critique of National Seeds Corporation Ltd. v. National Agro Seed Corporation](https://www.scconline.com/blog/post/2026/12/15/national-seeds-arbitral-award-interest-order-21-rule-1-cpc/)
 - Tue, 15 Dec 2026 03:30:34 +0000
 
