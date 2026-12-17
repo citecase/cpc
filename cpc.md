@@ -1,5 +1,8 @@
 # CPC & Civil Procedure Updates
 
+### [Order II Rule 2 CPC | Burden To Prove Maintainability Of Second Suit Lies On Plaintiff Who Admits Filing Earlier Suit: Supreme Court](https://www.livelaw.in/supreme-court/order-ii-rule-2-cpc-burden-to-prove-maintainability-of-second-suit-lies-on-plaintiff-who-admits-filing-earlier-suit-supreme-court-563040)
+- Thu, 17 Dec 2026 10:58:56 GMT
+
 ### [Order VII Rule 11 CPC | Defence Materials Can't Be Considered While Deciding Plaint Rejection Application: Supreme Court](https://www.livelaw.in/supreme-court/order-vii-rule-11-cpc-defence-materials-cant-be-considered-while-deciding-plaint-rejection-application-supreme-court-562932)
 - Thu, 17 Dec 2026 05:02:40 GMT
 
