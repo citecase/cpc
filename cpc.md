@@ -1,5 +1,8 @@
 # CPC & Civil Procedure Updates
 
+### [Mere absence of title documents or reliance on unprobated Will not grounds to reject plaint in injunction suit under Order 7 Rule 11 CPC: J&K and Ladakh HC](https://www.scconline.com/blog/post/2026/12/18/jk-hc-uprobated-will-no-ground-to-reject-plaint/)
+- Fri, 18 Dec 2026 03:30:43 +0000
+
 ### [Order II Rule 2 CPC | Burden To Prove Maintainability Of Second Suit Lies On Plaintiff Who Admits Filing Earlier Suit: Supreme Court](https://www.livelaw.in/supreme-court/order-ii-rule-2-cpc-burden-to-prove-maintainability-of-second-suit-lies-on-plaintiff-who-admits-filing-earlier-suit-supreme-court-563040)
 - Thu, 17 Dec 2026 10:58:56 GMT
 
